@@ -1,0 +1,34 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"phonos-desc": "Fornise na funsion par convertir el testo in voxe par pì łengue",
+	"phonos-error-category": "Pàjine co erori de vixuałixasion de Phonos",
+	"phonos-error-category-desc": "Ghe xe stà un eror ne’l riprodur Phonos.",
+	"phonos-audio-conversion-error": "No se ga podesto convertir l’audio in MP3:\n$1",
+	"phonos-directory-error": "No se ga podesto crear ła carteła de archiviasion $1",
+	"phonos-engine-error": "No se ga podesto xenerar el file audio co’l motor $1:\n$2",
+	"phonos-storage-error": "No se ga podesto salvar el file audio inte ła so destinasion finałe:\n$1",
+	"phonos-purge-needed-error": "No se poł far partir l’audio.",
+	"phonos-purge-needed-error-link": "Ricàrega ła pàjina e prova da novo.",
+	"phonos-tracking-category": "Pàjine che dòpara l’estension Phonos",
+	"phonos-tracking-category-desc": "Sta pàjina ła dòpara l’estension [https://www.mediawiki.org/wiki/Extension:Phonos Phonos].",
+	"phonos-invalid-title": "El file audio «$1» el ga un tìtoło mìa vàłido.",
+	"phonos-file-not-found": "El file audio «[$1 $2]» no’l xe stà catà.",
+	"phonos-file-not-audio": "El file «[[$1|$2]]» no’l xe un file audio.",
+	"phonos-player-aria-description": "Fa partir l’audio",
+	"phonos-aria-error": "No se poł far partir l’audio",
+	"phonos-ipa-too-long": "Trascrision IPA masa łonga da riprodur.",
+	"phonos-wikibase-api-error": "No se ga podesto recuperar l’entità da Wikibase: $1",
+	"phonos-wikibase-invalid-entity-lexeme": "Entità o łesema mìa vàłido: $1",
+	"phonos-wikibase-not-found": "Nissun audio catà par l’ełemento Wikibase: $1",
+	"phonos-wikibase-no-ipa": "Nissuna trascrision IPA catà.",
+	"phonos-empty-file-error": "L’audio xenerà el par vodo. L’IPA inserìo el podaria èsar mìa vàłido o mìa suportà da’l motor. Doparar el paràmetro «$1» el podaria jutar.",
+	"phonos-param-error": "Bisogna fornire na trascrision IPA, un file o un ełemento Wikibase.",
+	"phonos-rendering-disabled": "Par deso ła riprodusion de IPA ła xe desativà.",
+	"phonos-unsupported-language": "Ła łengua $1 no ła xe suportà da Phonos.",
+	"phonos-unsupported-language-with-suggestions": "Ła łengua $1 no ła xe suportà da Phonos. Ste łengue, forse conpagne, łe xe suportà: $2.",
+	"phonos-inline-audio-player-mode": "Inte’l modo de riprodusion audio in łinea, se poł fornire soło un file audio o un ełemento de Wikibase co na proprietà de audio de pronunsia ($1)."
+}
