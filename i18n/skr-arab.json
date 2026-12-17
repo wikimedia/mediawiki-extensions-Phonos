@@ -1,8 +1,10 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"phonos-error-category-desc": "Phonos پیش کرݨ وچ غلطی تھئی۔",
 	"phonos-player-aria-description": "آڈیو چلاؤ"
 }
