@@ -5,6 +5,31 @@
 			"Tauqeerkhansurani"
 		]
 	},
+	"phonos-desc": "ٻولیاں دی ہک حد کیتے متن توں تقریر خصوصیت ݙیو",
+	"phonos-error-category": "Phonos پیش کرݨ غلطیاں آلے صفحے",
 	"phonos-error-category-desc": "Phonos پیش کرݨ وچ غلطی تھئی۔",
-	"phonos-player-aria-description": "آڈیو چلاؤ"
+	"phonos-audio-conversion-error": "آڈیو کوں MP3 وچ بدلݨ وچ ناکام: $1",
+	"phonos-directory-error": "ذخیرہ ڈائریکٹری $1 بݨاوݨ وچ ناکام",
+	"phonos-engine-error": "$1 انجن ورت کے آڈیو فائل بݨاوݨ وچ ناکام: $2",
+	"phonos-storage-error": "آڈیو فائل کوں اوندی حتمی منزل تے ذخیرہ کرݨ وچ ناکام: $1",
+	"phonos-purge-needed-error": "آڈیو چلاوݨ توں قاصر۔",
+	"phonos-purge-needed-error-link": "صفحہ تازہ کرو تے ول کوشش کرو۔",
+	"phonos-tracking-category": "Phonos توسیع ورتݨ آلے صفحے",
+	"phonos-tracking-category-desc": "اے صفحہ [https://www.mediawiki.org/wiki/Extension:Phonos Phonos] توسیع ورتیندے۔",
+	"phonos-invalid-title": "آڈیو فائل \"$1\" دا عنوان غلط ہے۔",
+	"phonos-file-not-found": "آڈیو فائل \"[$1 $2]\" نئیں لبھی۔",
+	"phonos-file-not-audio": "فائل \"[[$1|$2]]\" آڈیو فائل کائنی۔",
+	"phonos-player-aria-description": "آڈیو چلاؤ",
+	"phonos-aria-error": "آڈیو چلاوݨ توں قاصر",
+	"phonos-ipa-too-long": "IPA پیش کرݨ کیتے ٻہوں لمبا ہے۔",
+	"phonos-wikibase-api-error": "Wikibase توں اینٹیٹی حاصل کرݨ توں قاصر: $1",
+	"phonos-wikibase-invalid-entity-lexeme": "غلط اینٹیٹی یا لیکسیم: $1",
+	"phonos-wikibase-not-found": "Wikibase آئٹم کیتے کوئی آڈیو نئیں لبھیا: $1",
+	"phonos-wikibase-no-ipa": "کوئی IPA نقل نہ ملی۔",
+	"phonos-empty-file-error": "بݨایا ڳیا آڈیو خالی ݙسدا ہے۔ ݙتا ڳیا IPA غلط ہو سڳدا ہے، یا انجن دی طرفوں معاون کائنی۔ '$1' پیرامیٹر استعمال کرݨ مدد کر سڳدا ہے۔",
+	"phonos-param-error": "IPA، ہک فائل، یا ہک Wikibase شے وچوں ہک ݙیوݨی پوسی۔",
+	"phonos-rendering-disabled": "IPA پیش کرݨ فی الحال غیر فعال ہے۔",
+	"phonos-unsupported-language": "زبان $1 Phonos دی طرفوں معاون کائنی۔",
+	"phonos-unsupported-language-with-suggestions": "زبان $1 Phonos دی طرفوں معاون کائنی۔ ہیٹھاں ممکنہ طور تے جڑیاں زباناں معاون ہن: $2۔",
+	"phonos-inline-audio-player-mode": "ان لائن آڈیو پلیئر موڈ وچ ہووݨ ویلے صرف ہک آڈیو فائل، یا تلفظ آڈیو ($1) خصوصیت آلا وکی بیس آئٹم، ݙتا ون٘ڄ سڳدے۔"
 }
